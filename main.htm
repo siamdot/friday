@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FRIDAY</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">FRIDAY</div>
+        <div class="nav-right">
+            <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">
+                <span class="toggle-track">
+                    <span class="toggle-thumb">
+                        <span class="icon-sun">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="5" />
+                                <line x1="12" y1="2" x2="12" y2="5" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="12" y1="19" x2="12" y2="22" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="4.22" y1="4.22" x2="6.34" y2="6.34" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="17.66" y1="17.66" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="2" y1="12" x2="5" y2="12" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="19" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="4.22" y1="19.78" x2="6.34" y2="17.66" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="17.66" y1="6.34" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </span>
+                        <span class="icon-moon">
+                            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                            </svg>
+                        </span>
+                    </span>
+                </span>
+            </button>
+            <span>♡</span>
+            <span>🛒</span>
+            <span>☰</span>
+        </div>
+    </header>
+
+    <section class="featured">
+        <h1>FRIDAY</h1>
+        <h2>Available Products</h2>
+        <p>Check out our latest collection of branded cigarettes.</p>
+
+        <div class="grid">
+
+            <!-- Card 1 -->
+            <div class="card">
+                <div class="img-wrap">
+                    <img src="image/1.jpeg" alt="Marlboro Red">
+                    <div class="badge">-11%</div>
+                    <button class="fav-btn">♡</button>
+                </div>
+                <div class="card-body">
+                    <div class="brand">Marlboro</div>
+                    <h3>Marlboro Red</h3>
+                    <div class="tags">
+                        <span class="tag">Full Flavor</span>
+                        <span class="tag">King Size</span>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="stock"><span class="stock-dot"></span>In Stock</div>
+                    <div class="divider"></div>
+                    <div class="price-row">
+                        <div class="price">
+                            <span class="new">৳599</span>
+                            <span class="old">৳699</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                                <line x1="3" y1="6" x2="21" y2="6" />
+                                <path d="M16 10a4 4 0 01-8 0" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <div class="img-wrap">
+                    <img src="image/2.jpeg"
+                        alt="Marlboro Blue Ice">
+                    <div class="badge">-29%</div>
+                    <button class="fav-btn">♡</button>
+                </div>
+                <div class="card-body">
+                    <div class="brand">Marlboro</div>
+                    <h3>Marlboro Blue Ice</h3>
+                    <div class="tags">
+                        <span class="tag">Menthol</span>
+                        <span class="tag">Ice Cool</span>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="stock"><span class="stock-dot"></span>In Stock</div>
+                    <div class="divider"></div>
+                    <div class="price-row">
+                        <div class="price">
+                            <span class="new">৳499</span>
+                            <span class="old">৳699</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                                <line x1="3" y1="6" x2="21" y2="6" />
+                                <path d="M16 10a4 4 0 01-8 0" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <div class="img-wrap">
+                    <img src="image/3.jpeg" alt="Lucky S">
+                    <div class="badge">-22%</div>
+                    <button class="fav-btn">♡</button>
+                </div>
+                <div class="card-body">
+                    <div class="brand">Lucky Strike</div>
+                    <h3>Lucky S</h3>
+                    <div class="tags">
+                        <span class="tag">Original</span>
+                        <span class="tag">Bold</span>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="stock"><span class="stock-dot"></span>In Stock</div>
+                    <div class="divider"></div>
+                    <div class="price-row">
+                        <div class="price">
+                            <span class="new">৳700</span>
+                            <span class="old">৳900</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                                <line x1="3" y1="6" x2="21" y2="6" />
+                                <path d="M16 10a4 4 0 01-8 0" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card">
+                <div class="img-wrap">
+                    <img src="image/4.jpeg" alt="Marlboro Black">
+                    <div class="badge">-40%</div>
+                    <button class="fav-btn">♡</button>
+                </div>
+                <div class="card-body">
+                    <div class="brand">Marlboro</div>
+                    <h3>Marlboro Black</h3>
+                    <div class="tags">
+                        <span class="tag">Smooth</span>
+                        <span class="tag">Premium</span>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="stock"><span class="stock-dot"></span>In Stock</div>
+                    <div class="divider"></div>
+                    <div class="price-row">
+                        <div class="price">
+                            <span class="new">৳300</span>
+                            <span class="old">৳500</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                                <line x1="3" y1="6" x2="21" y2="6" />
+                                <path d="M16 10a4 4 0 01-8 0" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="view-btn">View All Products →</button>
+    </section>
+
+    <section class="reviews">
+        <h3>Customer Reviews</h3>
+        <p>No reviews available yet. Be the first to share your experience!</p>
+    </section>
+
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark';
+            localStorage.setItem('theme', html.dataset.theme);
+        }
+
+        const saved = localStorage.getItem('theme');
+        if (saved) document.documentElement.dataset.theme = saved;
+    </script>
+
+</body>
+
+</html>
